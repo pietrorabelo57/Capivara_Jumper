@@ -1,9 +1,13 @@
 {
   "$GMObject":"",
-  "%Name":"Plat_vert",
-  "eventList":[],
+  "%Name":"obj_frases_loja",
+  "eventList":[
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":8,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+  ],
   "managed":true,
-  "name":"Plat_vert",
+  "name":"obj_frases_loja",
   "overriddenProperties":[],
   "parent":{
     "name":"Objects",
@@ -27,10 +31,7 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":{
-    "name":"plat_vert",
-    "path":"sprites/plat_vert/plat_vert.yy",
-  },
+  "spriteId":null,
   "spriteMaskId":null,
   "visible":true,
 }

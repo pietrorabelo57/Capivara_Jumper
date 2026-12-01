@@ -1,6 +1,6 @@
 global.velocidade = -7
 global.repetir = 4
-global.pontos = 1000
+global.pontos = 100
 global.metros = 0
 global.lista_metros = [0,100,200,300,400,500,600,700,800,800,900,1000,1500,1700,2500]
 global.nivel = 1

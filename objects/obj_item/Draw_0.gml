@@ -14,7 +14,7 @@ else
 draw_sprite (a_ai, 2,x + 30, y - 20 )
 }
 
-//draw_sprite_ext(placa_mini,1,x-10, y +50, 1,0.5,0,c_white,1)
+
 
 if (bloqueado = true)
 {
